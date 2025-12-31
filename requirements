@@ -1,0 +1,4 @@
+# Required Python libraries for Week 3 - Sales Data Analysis Project
+
+pandas       # Used for loading CSV files, cleaning data, and performing analysis
+numpy        # Supports mathematical operations used internally by pandas
